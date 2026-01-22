@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Annual Meeting | Florida Healthcare Engineering Association</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src='https://app.glueup.com/compiled/js/eb-widgets.min.js' type='text/javascript'></script>
+
+    <style>
+        :root {
+            --fhea-navy: #002855; /* FHEA Professional Blue */
+            --fhea-gold: #c5a96e; /* FHEA Gold Accents */
+            --text-main: #1f2937;
+            --text-muted: #4b5563;
+            --bg-color: #f3f4f6; 
+            --card-bg: #ffffff;
+            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION --- */
+        header {
+            background-color: var(--card-bg);
+            border-bottom: 3px solid var(--fhea-gold);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0.75rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-text {
+            font-weight: 800;
+            color: var(--fhea-navy);
+            font-size: 1.2rem;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        /* --- MODERN HERO BANNER --- */
+        .hero {
+            background: linear-gradient(rgba(0, 40, 85, 0.85), rgba(0, 40, 85, 0.85)), 
+                        url('https://www.fhea.org/resources/Pictures/Renaissance%20Orlando%20at%20SeaWorld.jpg'); /* Venue Image Placeholder */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            color: var(--fhea-gold);
+            font-weight: 600;
+        }
+
+        /* --- LAYOUT --- */
+        .container {
+            max-width: 1100px;
+            margin: -40px auto 4rem;
+            padding: 0 1.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 2rem;
+            box-shadow: var(--shadow);
+            margin-bottom: 2rem;
+            border-top: 4px solid var(--fhea-gold);
+        }
+
+        h2 {
+            color: var(--fhea-navy);
+            margin-bottom: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* --- AGENDA STYLING --- */
+        .agenda-item {
+            display: flex;
+            border-bottom: 1px solid #edf2f7;
+            padding: 1rem 0;
+        }
+        .agenda-time {
+            min-width: 150px;
+            font-weight: 700;
+            color: var(--fhea-navy);
+        }
+        .agenda-detail strong { color: var(--text-main); }
+        .agenda-detail p { font-size: 0.9rem; color: var(--text-muted); }
+
+        /* --- FLOORPLAN --- */
+        .floorplan-iframe {
+            position: relative;
+            width: 100%;
+            height: 600px; 
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background: var(--fhea-navy);
+            color: white;
+            text-align: center;
+            padding: 3rem;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 1.8rem; }
+            .agenda-item { flex-direction: column; }
+            .agenda-time { margin-bottom: 5px; }
+            .floorplan-iframe { height: 400px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo-text">FHEA 2026</a>
+            <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted);">ANNUAL TRADE SHOW & EDUCATION CONFERENCE</div>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-content">
+            <h1>2026 Annual Meeting</h1>
+            <p>May 17-20, 2026 | Renaissance Orlando at SeaWorld</p>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <div class="card">
+            <h2>Conference Overview</h2>
+            <p>Join the <strong>Florida Healthcare Engineering Association</strong> for our premiere annual event. This year's theme, <em>"Team Up with FHEA,"</em> brings together facility managers, engineers, and supporting members for four days of intensive education, networking, and the state's largest healthcare engineering trade show.</p>
+            
+            <div style="margin-top: 1.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px;">
+                <div style="background: #f8fafc; padding: 15px; border-radius: 8px; text-align: center;">
+                    <span style="display:block; font-size: 1.5rem; color: var(--fhea-navy);">8.0+</span>
+                    <span style="font-size: 0.8rem; font-weight: 600;">CE Hours</span>
+                </div>
+                <div style="background: #f8fafc; padding: 15px; border-radius: 8px; text-align: center;">
+                    <span style="display:block; font-size: 1.5rem; color: var(--fhea-navy);">280+</span>
+                    <span style="font-size: 0.8rem; font-weight: 600;">Exhibit Booths</span>
+                </div>
+                <div style="background: #f8fafc; padding: 15px; border-radius: 8px; text-align: center;">
+                    <span style="display:block; font-size: 1.5rem; color: var(--fhea-navy);">$209</span>
+                    <span style="font-size: 0.8rem; font-weight: 600;">Nightly Room Rate</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Monday, May 18 Highlights</h2>
+            
+            <div class="agenda-item">
+                <div class="agenda-time">8:15 AM - 9:15 AM</div>
+                <div class="agenda-detail">
+                    <strong>Keynote: Brian Boyle</strong>
+                    <p>Iron Heart: The Power of Resilience and Professionalism</p>
+                </div>
+            </div>
+
+            <div class="agenda-item">
+                <div class="agenda-time">9:45 AM - 10:45 AM</div>
+                <div class="agenda-detail">
+                    <strong>Lifecycle of an Air Handler</strong>
+                    <p>Presented by: Hank Nirider, Todd Jones, and Lucian Hornbuckle (SSR)</p>
+                </div>
+            </div>
+
+            <div class="agenda-item">
+                <div class="agenda-time">4:00 PM - 7:00 PM</div>
+                <div class="agenda-detail">
+                    <strong>Fan Fest Trade Show Open</strong>
+                    <p>Grand opening of the exhibit hall with networking and prizes.</p>
+                </div>
+            </div>
+            
+            <p style="margin-top: 1rem; font-size: 0.9rem;"><a href="https://www.fhea.org/2026-annual-meeting" target="_blank" style="color: var(--fhea-navy); font-weight: 600;">View Full Schedule &rarr;</a></p>
+        </div>
+
+        <section class="card" id="floorplan">
+            <h2>Exhibit Floorplan</h2>
+            <p style="margin-bottom: 1rem; color: var(--text-muted); font-size: 0.9rem;">View available booths and sponsorship locations for the 2026 Trade Show.</p>
+            <div class="floorplan-iframe">
+                <iframe
+                    title="FHEA 2026 Floorplan"
+                    src="https://homebase.map-dynamics.com/fhea2026/floorplan"
+                    loading="lazy"
+                    style="display:block; width:100%; height:100%; border:0;">
+                </iframe>
+            </div>
+        </section>
+
+        <div class="card">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2>Conference Registration & Sponsorships</h2>
+                <p style="color: var(--text-muted);">Secure your attendee pass or exhibitor package below.</p>
+            </div>
+
+            <iframe 
+                class="eb-widget" 
+                id="eb-widget-event-registration" 
+                name="eb-widget-event-registration" 
+                data-auto-adjust-height="true" 
+                src="https://glueupna.glueup.com/organization/4582/widget/event-registration/?lang=en&eventID=168286">
+            </iframe>
+        </div>
+
+    </div>
+
+    <footer>
+        <p><strong>Florida Healthcare Engineering Association</strong></p>
+        <p>11812 N. 56th Street, Tampa, FL 33617</p>
+        <p style="margin-top: 1rem; opacity: 0.7;">&copy; 2026 FHEA. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
